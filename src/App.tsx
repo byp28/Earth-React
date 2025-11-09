@@ -1,7 +1,7 @@
 import { Canvas } from "@react-three/fiber"
 import Earth from "./Earth"
 import Stars from "./Stars"
-import Atmosphere from "./atmosphere"
+import Atmosphere from "./Atmosphere"
 
 
 

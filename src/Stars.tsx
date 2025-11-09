@@ -1,5 +1,3 @@
-import * as THREE from 'three'
-
 
  
   const starCount = 100000
@@ -22,7 +20,7 @@ export default function Stars() {
           attach='attributes-position'
           count={starCount}
           itemSize={3}
-          array={starVertices} args={[]}        />
+          array={starVertices} args={[starVertices,3]} />
       </bufferGeometry>
       <pointsMaterial
         size={0.1}

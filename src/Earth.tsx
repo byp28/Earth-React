@@ -21,7 +21,7 @@ export default function Earth(props: ThreeElements['mesh']) {
 
 
 
-    useFrame((state, delta) => {
+    useFrame((_state, delta) => {
         meshRef.current.rotation.y += delta*0.08
         //RotateAnimeSpere(delta*0.02)
     })
